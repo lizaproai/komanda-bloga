@@ -1,0 +1,12 @@
+{
+  "font": "Montserrat",
+  "subtitleColor": "#FFFFFF",
+  "highlightColor": "#FFD24A",
+  "accentColor": "#FF5A36",
+  "hookBackground": "#111111",
+  "hookText": "#FFFFFF",
+  "subtitleSize": 76,
+  "subtitleBottom": 520,
+  "wordsPerLine": 3,
+  "zoomOnCuts": 1.08
+}

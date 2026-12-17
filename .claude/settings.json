@@ -1,0 +1,8 @@
+{
+  "env": {"HF_HUB_DISABLE_XET": "1"},
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/setup.sh\" > /tmp/setup-studii.log 2>&1 || echo 'Студия не установилась, см. /tmp/setup-studii.log'", "timeout": 600}]}
+    ]
+  }
+}

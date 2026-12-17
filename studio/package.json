@@ -1,0 +1,15 @@
+{
+  "name": "studiya-montazha",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "bash scripts/render.sh"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.550"
+  }
+}

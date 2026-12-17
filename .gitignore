@@ -1,0 +1,8 @@
+node_modules/
+studio/.venv/
+video/vhod/*
+video/gotovo/*
+!video/*/.gitkeep
+studio/public/rabota/*/norm.mp4
+studio/public/muzyka/*
+!studio/public/muzyka/.gitkeep
