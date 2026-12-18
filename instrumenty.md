@@ -82,7 +82,9 @@
 | Railway | сервер для ботов | если команда напишет тебе своего Telegram-бота — он живёт здесь. Платный |
 
 ## Хочешь монтировать на своём компьютере, а не в облаке
-В облаке студия ставится сама. Для Windows отправь в Claude Code на компьютере:
+В облаке студия ставится сама. На своём компьютере отправь в Claude Code промпт для своей системы.
+
+**Windows:**
 
 ```
 Поставь мне студию монтажа на этот компьютер и проверь, что всё работает:
@@ -95,6 +97,18 @@ pip install openai-whisper demucs
 npm install -g @anthropic-ai/claude-code
 npm install -g @remotion/cli --allow-scripts=esbuild
 Если команды python нет или открывается Microsoft Store — исправь. Объясняй коротко, что делаешь.
+```
+**Mac:**
+```
+Поставь мне студию монтажа на этот Mac и проверь, что всё работает:
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+brew install ffmpeg python@3.12 node git
+python3.12 -m venv ~/vstudio-env
+~/vstudio-env/bin/pip install torch torchaudio torchvision
+~/vstudio-env/bin/pip install openai-whisper demucs
+npm install -g @anthropic-ai/claude-code
+npm install -g @remotion/cli
+Homebrew попросит пароль от Mac — подскажи мне, что его нужно ввести вслепую (буквы не видны) и нажать Enter. Если brew после установки не находится — добавь его в PATH, как Homebrew напишет в конце. Объясняй коротко, что делаешь.
 ```
 Что это: ffmpeg режет видео; Python и Node — на них всё работает; Git и Claude Code — чтобы ставить плагины; PyTorch и Whisper — распознавание речи для субтитров; Demucs — отделяет голос от музыки; Remotion — собирает ролик. Без видеокарты всё работает, но медленнее.
 
